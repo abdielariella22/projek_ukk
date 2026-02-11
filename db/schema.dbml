@@ -1,0 +1,33 @@
+
+// DBML schema adapted to this project's Firestore naming
+Table follows {
+  following_user_id varchar
+  followed_user_id varchar
+  created_at timestamp
+}
+
+Table siswa {
+  idSiswa varchar [primary key]
+  nama varchar
+  email varchar
+  kelas varchar
+  nisn varchar
+  password varchar
+  role varchar
+  createdAt timestamp
+}
+
+Table posts {
+  id varchar [primary key]
+  title varchar
+  body text [note: 'Content of the post']
+  idSiswa varchar [not null] // references `siswa.idSiswa`
+  status varchar
+  createdAt timestamp
+}
+
+Ref user_posts: posts.idSiswa > siswa.idSiswa // many-to-one
+
+Ref: siswa.idSiswa < follows.following_user_id
+
+Ref: siswa.idSiswa < follows.followed_user_id

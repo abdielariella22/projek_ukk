@@ -1,0 +1,4 @@
+- [x] Update pengembalian_tab.dart to display "Buku telah sukses dikembalikan pada: [tanggal]" in Riwayat Selesai tab
+- [x] Add pdf and printing dependencies to pubspec.yaml
+- [x] Update pengembalian_buku.dart to add PDF printing functionality for return receipt
+- [x] Run flutter pub get to install new dependencies
