@@ -226,7 +226,7 @@ class SocialService {
       return SiswaModel.fromMap(d.data() as Map<String, dynamic>, d.id);
     }).toList();
   }
-
+//  hai updil
   Future<List<SiswaModel>> getFollowing(String userId) async {
     final snap = await _firestore
         .collection(followsCollection)
